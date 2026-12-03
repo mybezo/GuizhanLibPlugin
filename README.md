@@ -1,10 +1,11 @@
 # GuizhanLibPlugin
 
 [![Build Status](https://builds.guizhanss.com/api/badge/ybw0014/GuizhanLibPlugin/master/latest)](https://builds.guizhanss.com/ybw0014/GuizhanLibPlugin/master)
+[![CI](https://github.com/mybezo/GuizhanLibPlugin/actions/workflows/ci.yml/badge.svg)](https://github.com/mybezo/GuizhanLibPlugin/actions/workflows/ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/net.guizhanss/GuizhanLibPlugin.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22net.guizhanss%22%20AND%20a:%22GuizhanLibPlugin%22)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 
-A library plugin for [Slimefun](https://github.com/Slimefun/Slimefun4) addon development.
+A library plugin for [Slimefun](https://github.com/mybezo/Slimefun4-Gugu) addon development (made for the mybezo Slimefun edition).
 
 GuizhanLibPlugin bundles the [GuizhanLib](https://github.com/ybw0014/GuizhanLib) library into a single server plugin, so multiple addons can share one copy of the library instead of shading it individually. It also provides an auto-updater with a selectable update site.
 
@@ -21,11 +22,18 @@ GuizhanLibPlugin bundles the [GuizhanLib](https://github.com/ybw0014/GuizhanLib)
 |-------------|---------|
 | Java        | 17+     |
 | Server      | Spigot / Paper 1.18+ |
-| Slimefun    | Required |
+| Slimefun    | Required: the [mybezo Slimefun edition](https://github.com/mybezo/Slimefun4-Gugu) ([latest build](https://github.com/mybezo/Slimefun4-Gugu/releases/tag/exp)) |
 
 ## Download
 
-Download the latest build from the build site: [**builds.guizhanss.com**](https://builds.guizhanss.com/ybw0014/GuizhanLibPlugin/master)
+Download the latest build of this fork from the
+[Actions tab](https://github.com/mybezo/GuizhanLibPlugin/actions/workflows/ci.yml): open a run and download the
+**GuizhanLibPlugin** artifact.
+
+Original builds: [**builds.guizhanss.com**](https://builds.guizhanss.com/ybw0014/GuizhanLibPlugin/master)
+
+Addons of the mybezo edition that can use it are listed in the
+[Slimefun README](https://github.com/mybezo/Slimefun4-Gugu).
 
 ## Usage
 
