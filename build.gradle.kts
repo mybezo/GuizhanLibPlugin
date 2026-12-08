@@ -76,6 +76,11 @@ tasks.shadowJar {
     archiveBaseName = "SF_GuizhanLibPlugin"
 }
 
+// the plain jar gets the same name, so the shaded jar replaces it as before
+tasks.jar {
+    archiveBaseName = "SF_GuizhanLibPlugin"
+}
+
 publishing {
     publications {
         create<MavenPublication>("maven") {
