@@ -73,6 +73,7 @@ tasks.shadowJar {
     doRelocate("com.github.houbb")
     doRelocate("org.bstats")
     archiveClassifier = ""
+    archiveBaseName = "SF_GuizhanLibPlugin"
 }
 
 publishing {
